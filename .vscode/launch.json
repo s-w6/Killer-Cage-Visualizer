@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Package: Killer_Cages",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "Killer_Cages"
+        }
+    ]
+}
